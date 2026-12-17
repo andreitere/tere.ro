@@ -31,8 +31,8 @@ interface HowToData {
  * Shows navigation path in Google search results like: Home > Blog > Category > Article
  */
 export const useBreadcrumbs = (items: BreadcrumbItem[]) => {
-  const baseUrl = "https://tere.ro";
-  
+  const resolveUrl = createSitePathResolver({ absolute: true });
+
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -40,7 +40,7 @@ export const useBreadcrumbs = (items: BreadcrumbItem[]) => {
       "@type": "ListItem",
       position: index + 1,
       name: item.name,
-      item: item.url.startsWith("http") ? item.url : `${baseUrl}${item.url}`,
+      item: item.url.startsWith("http") ? item.url : resolveUrl(item.url).value,
     })),
   };
 

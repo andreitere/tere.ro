@@ -31,7 +31,7 @@ export const useArticleMeta = (
   const route = useRoute();
 
   const baseUrl = config.public.siteUrl || "https://tere.ro";
-  const currentUrl = `${baseUrl}${route.path}`;
+  const currentUrl = withSiteUrl(route.path).value;
   const defaultImage = "https://avatars.githubusercontent.com/u/3197966?v=4";
 
   // Default meta that applies to all pages
@@ -52,8 +52,7 @@ export const useArticleMeta = (
       lang: 'en'
     },
     link: [
-      { rel: 'icon', type: 'image/x-icon', href: defaultMeta.icon },
-      { rel: 'canonical', href: currentUrl }
+      { rel: 'icon', type: 'image/x-icon', href: defaultMeta.icon }
     ]
   });
 

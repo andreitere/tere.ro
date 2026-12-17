@@ -98,5 +98,7 @@ RewriteRule ^([^/]+)/([^/]+)$ /$1/$2/ [L,R=301]
   ForceType application/json
 </Files>
 
-# Custom 404 error page
-ErrorDocument 404 /not-found.html
+# Serve the generated error page with a 404, including direct requests.
+RewriteCond %{ENV:REDIRECT_STATUS} !^404$
+RewriteRule ^not-found(?:\.html|/index\.html|/)?$ - [R=404,L]
+ErrorDocument 404 /not-found/index.html

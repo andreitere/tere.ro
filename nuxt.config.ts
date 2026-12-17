@@ -29,6 +29,15 @@ export default defineNuxtConfig({
   },
   site: {
     url: "https://tere.ro",
+    trailingSlash: true,
+  },
+  sitemap: {
+    exclude: ["/not-found", "/not-found/"],
+  },
+  experimental: {
+    defaults: {
+      nuxtLink: { trailingSlash: "append" },
+    },
   },
   ogImage: {
     debug: true,

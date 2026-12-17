@@ -7,6 +7,7 @@ definePageMeta({
 
 // Define meta information for the 404 page
 useSeoMeta({
+  robots: "noindex",
   title: "Page Not Found | Andrei Terecoasa",
   description: "Looks like you've ventured into uncharted territory. Let's help you find your way back.",
 });

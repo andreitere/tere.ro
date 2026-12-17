@@ -9,9 +9,14 @@ const toggleColorMode = () => {
 }
 
 const route = useRoute()
+const error = useError();
+const canonicalUrl = withSiteUrl(computed(() => route.path));
 useHead(computed(() => ({
   link: [
-    { rel: 'alternate', type: 'text/markdown', href: route.path || '/' }
+    { rel: 'alternate', type: 'text/markdown', href: route.path || '/' },
+    ...(route.name && route.name !== 'not-found' && !error.value
+      ? [{ rel: 'canonical', href: canonicalUrl.value }]
+      : [])
   ]
 })))
 </script>
