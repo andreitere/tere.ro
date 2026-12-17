@@ -47,6 +47,10 @@ export const tag_display_names = {
   flutter: "Flutter",
   ai: "AI",
   gemini: "Gemini",
+  tailscale: "Tailscale",
+  "raspberry-pi": "Raspberry Pi",
+  approle: "AppRole",
+  agents: "Agents",
 };
 
 export const getDisplayName = (key: string) => {
