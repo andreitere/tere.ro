@@ -88,8 +88,9 @@ const accentColor = computed(() => props.theme || colors.blue);
         display: 'flex',
         flexDirection: 'row',
         alignItems: 'center',
-        gap: '4px',
+        gap: '6px',
       }">
+        <img src="/apple-touch-icon.png" alt="" width="24" height="24" :style="{ borderRadius: '5px' }" />
         <span :style="{ color: colors.fgDark }">~/tere.ro</span>
         <span v-if="category" :style="{ color: accentColor }">/{{ category }}</span>
       </div>

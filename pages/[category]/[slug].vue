@@ -71,7 +71,7 @@ const articleSchema = {
     name: "Andrei Terecoasa",
     logo: {
       "@type": "ImageObject",
-      url: "https://avatars.githubusercontent.com/u/3197966?v=4"
+      url: "https://tere.ro/apple-touch-icon.png"
     }
   },
   mainEntityOfPage: {

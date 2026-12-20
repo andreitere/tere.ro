@@ -40,7 +40,6 @@ export const useArticleMeta = (
     twitterCard: "summary_large_image" as const,
     ogLocale: "en_US",
     language: "English",
-    icon: "/favicon.ico",
     alternateLanguages: {
       "en-US": currentUrl
     }
@@ -50,10 +49,7 @@ export const useArticleMeta = (
   useHead({
     htmlAttrs: {
       lang: 'en'
-    },
-    link: [
-      { rel: 'icon', type: 'image/x-icon', href: defaultMeta.icon }
-    ]
+    }
   });
 
   switch (type) {
