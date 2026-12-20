@@ -51,6 +51,7 @@ export const tag_display_names = {
   "raspberry-pi": "Raspberry Pi",
   approle: "AppRole",
   agents: "Agents",
+  docker: "Docker",
 };
 
 export const getDisplayName = (key: string) => {
